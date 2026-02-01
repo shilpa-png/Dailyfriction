@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Friction Logger</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>Daily-life Friction Logger</h1>
+    <p>Log small daily problems that you faced today.</p>
+    <img src="daily.jpg" alt="daily">
+    <form id="frictionform">
+        <!-- Friction description -->
+        <label for="frictiontext">What happened?</label><br>
+        <input type="text"
+        id="frictiontext"
+        placeholder="e.g., Bus was late"
+        required>
+        <br><br>
+        <!-- Category -->
+         <label for="Category">Category</label><br>
+         <select id="Category" required>
+            <option value="">Select category</option>
+            <option value="Study">Study</option>
+            <option value="Travel">Travel</option>
+            <option value="Technology">Technology</option>
+            <option value="People">People</option>
+            <option value="Health">Health</option>
+         </select>
+
+         <br><br>
+         <!-- Time of day -->
+          <label for="time">Time of day</label>
+          <select  id="time" required>
+            <option value="">Select time</option>
+            <option value="Morning">Morning</option>
+            <option value="Afternoon">Afternoon</option>
+            <option value="Evening">Evening</option>
+            <option value="Night">Night</option>
+          </select>
+          <!-- Severity -->
+        <label for="severity">Severity (1 = low, 5 = high)</label><br>
+        <input 
+            type="range" 
+            id="severity" 
+            min="1" 
+            max="5" 
+            value="3"
+        >
+        <span id="severityValue">3</span>
+        <br><br>
+
+        <!-- Submit -->
+        <button type="submit">Save Friction</button>
+    </form>
+    <br>
+    <a href="insights.html">Go to Insights</a>
+    <script src="script.js"></script>
+    
+</body>
+</html>
